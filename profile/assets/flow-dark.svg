@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="How it works: every sale, kitchen ticket, stock count, shift and journal entry flows into the Coffee POS AI engine, which returns a morning briefing, sales forecast, prep plan, reorder alerts and answers in Bangla or English.">
+<title>How Coffee POS AI works</title>
+<style>.f{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, 'Noto Sans Bengali', 'Nirmala UI', sans-serif}
+    @keyframes flow{to{stroke-dashoffset:-24}}
+    @keyframes pulse{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.6;transform:scale(1.08)}}
+    .w{stroke-dasharray:3 9;animation:flow 1.1s linear infinite}
+    .p{transform-origin:480px 150px;animation:pulse 2.6s ease-in-out infinite}</style>
+<rect width="960" height="300" rx="20" fill="#0B1414"/>
+<text class="f" x="40" y="34" fill="#A3ABA8" font-size="11" font-weight="700" letter-spacing="1.6">WHAT HAPPENS</text>
+<text class="f" x="920" y="34" fill="#A3ABA8" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1.6">WHAT YOU GET</text>
+<path class="w" d="M220 78 C 330 78, 340 150, 420 150" fill="none" stroke="#3FC1BF" stroke-width="2" stroke-linecap="round" style="animation-delay:0.0s"/>
+<rect x="40" y="62" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<circle cx="58" cy="78" r="4" fill="#3FC1BF"/>
+<text class="f" x="72" y="83" fill="#F4F4F0" font-size="13" font-weight="600">Every sale</text>
+<path class="w" d="M220 126 C 330 126, 340 150, 420 150" fill="none" stroke="#3FC1BF" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.2s"/>
+<rect x="40" y="110" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<circle cx="58" cy="126" r="4" fill="#3FC1BF"/>
+<text class="f" x="72" y="131" fill="#F4F4F0" font-size="13" font-weight="600">Kitchen tickets</text>
+<path class="w" d="M220 174 C 330 174, 340 150, 420 150" fill="none" stroke="#3FC1BF" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.4s"/>
+<rect x="40" y="158" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<circle cx="58" cy="174" r="4" fill="#3FC1BF"/>
+<text class="f" x="72" y="179" fill="#F4F4F0" font-size="13" font-weight="600">Stock &amp; recipes</text>
+<path class="w" d="M220 222 C 330 222, 340 150, 420 150" fill="none" stroke="#3FC1BF" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.6000000000000001s"/>
+<rect x="40" y="206" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<circle cx="58" cy="222" r="4" fill="#3FC1BF"/>
+<text class="f" x="72" y="227" fill="#F4F4F0" font-size="13" font-weight="600">Staff &amp; shifts</text>
+<path class="w" d="M220 270 C 330 270, 340 150, 420 150" fill="none" stroke="#3FC1BF" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.8s"/>
+<rect x="40" y="254" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<circle cx="58" cy="270" r="4" fill="#3FC1BF"/>
+<text class="f" x="72" y="275" fill="#F4F4F0" font-size="13" font-weight="600">Books &amp; VAT</text>
+<path class="w" d="M540 150 C 620 150, 630 78, 740 78" fill="none" stroke="#E0A800" stroke-width="2" stroke-linecap="round" style="animation-delay:0.0s"/>
+<rect x="740" y="62" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<g transform="translate(758 78) scale(.5)"><path d="M0-9l2.2 6.8L9 0l-6.8 2.2L0 9l-2.2-6.8L-9 0l6.8-2.2z" fill="#FFCB44"/></g>
+<text class="f" x="772" y="83" fill="#F4F4F0" font-size="13" font-weight="600">Morning briefing</text>
+<path class="w" d="M540 150 C 620 150, 630 126, 740 126" fill="none" stroke="#E0A800" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.2s"/>
+<rect x="740" y="110" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<g transform="translate(758 126) scale(.5)"><path d="M0-9l2.2 6.8L9 0l-6.8 2.2L0 9l-2.2-6.8L-9 0l6.8-2.2z" fill="#FFCB44"/></g>
+<text class="f" x="772" y="131" fill="#F4F4F0" font-size="13" font-weight="600">Sales forecast</text>
+<path class="w" d="M540 150 C 620 150, 630 174, 740 174" fill="none" stroke="#E0A800" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.4s"/>
+<rect x="740" y="158" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<g transform="translate(758 174) scale(.5)"><path d="M0-9l2.2 6.8L9 0l-6.8 2.2L0 9l-2.2-6.8L-9 0l6.8-2.2z" fill="#FFCB44"/></g>
+<text class="f" x="772" y="179" fill="#F4F4F0" font-size="13" font-weight="600">Prep plan</text>
+<path class="w" d="M540 150 C 620 150, 630 222, 740 222" fill="none" stroke="#E0A800" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.6000000000000001s"/>
+<rect x="740" y="206" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<g transform="translate(758 222) scale(.5)"><path d="M0-9l2.2 6.8L9 0l-6.8 2.2L0 9l-2.2-6.8L-9 0l6.8-2.2z" fill="#FFCB44"/></g>
+<text class="f" x="772" y="227" fill="#F4F4F0" font-size="13" font-weight="600">Reorder alerts</text>
+<path class="w" d="M540 150 C 620 150, 630 270, 740 270" fill="none" stroke="#E0A800" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.8s"/>
+<rect x="740" y="254" width="180" height="32" rx="10" fill="#121C1C" stroke="#24302F"/>
+<g transform="translate(758 270) scale(.5)"><path d="M0-9l2.2 6.8L9 0l-6.8 2.2L0 9l-2.2-6.8L-9 0l6.8-2.2z" fill="#FFCB44"/></g>
+<text class="f" x="772" y="275" fill="#F4F4F0" font-size="13" font-weight="600">Answers in Bangla</text>
+<circle class="p" cx="480" cy="150" r="74" fill="#3FC1BF"/>
+<circle cx="480" cy="150" r="60" fill="#066A69"/>
+<circle cx="480" cy="150" r="60" fill="none" stroke="#FFCB44" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 6"/>
+<g transform="translate(480 128)"><path d="M0-9l2.2 6.8L9 0l-6.8 2.2L0 9l-2.2-6.8L-9 0l6.8-2.2z" fill="#FFCB44" transform="scale(1.3)"/></g>
+<text class="f" x="480" y="162" fill="#fff" text-anchor="middle" font-size="15" font-weight="800">AI engine</text>
+<text class="f" x="480" y="179" fill="#fff" fill-opacity=".7" text-anchor="middle" font-size="9.5">learns your restaurant</text>
+</svg>

@@ -1,18 +1,26 @@
 # Coffee POS AI
 
-> Coffee POS AI is an AI-powered restaurant operating system made for Bangladesh. One app runs the whole restaurant: orders, kitchen, stock, staff, customers and accounts, with an AI manager built in, in Bangla and English.
+> Coffee POS AI is an AI-native restaurant operating system for Bangladesh, built as SaaS. Billing, kitchen, stock, staff, customers and accounts write to one live model of the restaurant, and an AI manager turns it into decisions, in Bangla and English.
 
-Coffee POS AI is in active development. The source code is private. For a demo or early access, email sales@coffeeposai.com.
+Coffee POS AI is in active development. The source code is private. Early access opens first to a small group of restaurants and cafés in Bangladesh. Contact: sales@coffeeposai.com.
+
+## AI manager
+
+- Morning briefing: sales against the same day last week, closing forecast, rush ahead, what to fix first.
+- Sales forecast: today hour by hour, learned from the restaurant's own weekday patterns.
+- Prep plan: recipes plus stock on hand become how much of each dish the kitchen can make.
+- Stock autopilot: hours and days of stock left per ingredient, with reorder quantities.
+- Menu insights: stars, rising dishes and slow sellers.
+- Ask anything: plain answers about sales, rush hours, best sellers and stock, in Bangla or English.
 
 ## Modules
 
-- POS: billing for dine-in, takeaway and delivery, tables, split bills, discounts.
+- POS: dine-in, takeaway and delivery, tables, split bills, offers.
 - Chef Board: kitchen display that replaces paper tickets.
-- Stock: ingredients, purchases, suppliers, recipes, waste, prep forecast.
-- Staff: attendance, shifts, leave, payroll.
+- Stock: ingredients, purchases, suppliers, recipes, food cost, waste.
+- Staff: attendance, roster, leave, payroll.
 - Customers: profiles by phone number, visits, spending.
-- Accounts: double-entry books, VAT, profit and loss, balance sheet.
-- AI: daily briefing, sales and demand forecasts, prep plans.
+- Accounts: double-entry books, payables, receivables, VAT, profit and loss, balance sheet.
 
 ## Links
 
