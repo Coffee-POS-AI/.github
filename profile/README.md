@@ -5,13 +5,6 @@
   </picture>
 </a>
 
-<p align="center">
-  <a href="https://coffeeposai.com"><img src="./assets/badge-website.svg" alt="Website: coffeeposai.com" height="36"></a>
-  <a href="mailto:sales@coffeeposai.com"><img src="./assets/badge-sales.svg" alt="Email: sales@coffeeposai.com" height="36"></a>
-</p>
-
-<br>
-
 ## Not a POS. A business that runs itself.
 
 Owners do not need another app to feed. They spend their day chasing sales, stock, staff and money across a billing machine, paper slips, notebooks and spreadsheets.
