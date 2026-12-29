@@ -1,0 +1,20 @@
+# Coffee POS AI
+
+> Coffee POS AI is an AI-powered restaurant operating system made for Bangladesh. One app runs the whole restaurant: orders, kitchen, stock, staff, customers and accounts, with an AI manager built in, in Bangla and English.
+
+Coffee POS AI is in active development. The source code is private. For a demo or early access, email sales@coffeeposai.com.
+
+## Modules
+
+- POS: billing for dine-in, takeaway and delivery, tables, split bills, discounts.
+- Chef Board: kitchen display that replaces paper tickets.
+- Stock: ingredients, purchases, suppliers, recipes, waste, prep forecast.
+- Staff: attendance, shifts, leave, payroll.
+- Customers: profiles by phone number, visits, spending.
+- Accounts: double-entry books, VAT, profit and loss, balance sheet.
+- AI: daily briefing, sales and demand forecasts, prep plans.
+
+## Links
+
+- [Website](https://coffeeposai.com/): Coffee POS AI website.
+- [GitHub](https://github.com/Coffee-POS-AI): Coffee POS AI organization profile.
