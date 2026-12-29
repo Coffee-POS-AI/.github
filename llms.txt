@@ -1,6 +1,6 @@
 # Coffee POS AI
 
-> Coffee POS AI is an AI-native restaurant operating system for Bangladesh, built as SaaS. Billing, kitchen, stock, staff, customers and accounts write to one live model of the restaurant, and an AI manager turns it into decisions, in Bangla and English.
+> Coffee POS AI is not just a POS. It is a complete AI-run business ecosystem for Bangladesh, built as SaaS. Sales, kitchen, stock, staff, customers and accounts live in one place and update each other; an AI manager does the routine work and brings the owner only the decisions that need them, in Bangla and English. Food businesses first (restaurants, cafés, cloud kitchens, chains); retail and multi-branch on the roadmap.
 
 Coffee POS AI is in active development. The source code is private. Early access opens first to a small group of restaurants and cafés in Bangladesh. Contact: sales@coffeeposai.com.
 

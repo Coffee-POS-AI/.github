@@ -1,7 +1,7 @@
 <a href="https://coffeeposai.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Coffee POS AI: your restaurant, run by AI. The AI Manager answers 'What needs my attention today?' with yesterday's sales, today's rush and a stock reorder." width="100%">
+    <img src="./assets/hero-light.svg" alt="Coffee POS AI: your business runs itself. The AI Manager answers 'What needs my attention today?' with yesterday's sales, today's rush and a stock reorder." width="100%">
   </picture>
 </a>
 
@@ -12,11 +12,13 @@
 
 <br>
 
-## A POS is where the data comes in. The AI is the product.
+## Not a POS. A business that runs itself.
 
-Restaurant owners do not need another billing screen. They need someone who watches every order, every gram of stock and every taka, then says **what to do next**.
+Owners do not need another app to feed. They spend their day chasing sales, stock, staff and money across a billing machine, paper slips, notebooks and spreadsheets.
 
-Coffee POS AI is an **AI-native restaurant operating system**, delivered as SaaS. Billing, kitchen, stock, staff, customers and accounts all write to one live model of your restaurant. An AI manager reads that model all day and turns it into decisions.
+Coffee POS AI is a **complete AI-run ecosystem**, delivered as SaaS. Sales, kitchen, stock, staff, customers and accounts live in one place and update each other on their own. An AI manager watches all of it, does the routine work and brings you only the decisions that need you.
+
+**Less typing. Less checking. Less effort. More business.**
 
 <br>
 
@@ -51,7 +53,7 @@ Coffee POS AI is an **AI-native restaurant operating system**, delivered as SaaS
     </td>
     <td valign="top">
       <h4>⭐ Menu insights</h4>
-      Stars, rising dishes and slow sellers, so the menu earns more every month.
+      Stars, rising items and slow sellers, so what you sell earns more every month.
     </td>
     <td valign="top">
       <h4>💬 Ask anything</h4>
@@ -62,7 +64,7 @@ Coffee POS AI is an **AI-native restaurant operating system**, delivered as SaaS
 
 <br>
 
-## One OS. Every part of the restaurant.
+## One ecosystem. Every part of the business.
 
 | | Module | What it runs |
 | :-: | --- | --- |
@@ -75,11 +77,12 @@ Coffee POS AI is an **AI-native restaurant operating system**, delivered as SaaS
 
 <br>
 
-## Built for Bangladesh. Built to scale.
+## Built for Bangladesh. Built to grow with you.
 
 - **Local by design:** bKash, Nagad, Rocket and Upay. Foodpanda, Pathao Food and Foodi. VAT, SD and service charge. Every screen in Bangla and English. Bangla on 58 mm thermal receipts.
 - **SaaS by design:** built as a multi-tenant cloud service. One subscription, every feature, no server in the back room.
 - **Everywhere you work:** web first, then Windows, macOS, Android and iOS, on one account.
+- **For food businesses first:** restaurants, cafés, cloud kitchens and food chains, with retail and multi-branch on the roadmap.
 
 <br>
 
@@ -88,7 +91,7 @@ Coffee POS AI is an **AI-native restaurant operating system**, delivered as SaaS
 Coffee POS AI is in active development, and the source code is private.
 Early access opens first to a small group of restaurants and cafés in Bangladesh.
 
-**Want the AI manager in your restaurant?** Write to [sales@coffeeposai.com](mailto:sales@coffeeposai.com).
+**Want your business to run itself?** Write to [sales@coffeeposai.com](mailto:sales@coffeeposai.com).
 
 <br>
 

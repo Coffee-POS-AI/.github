@@ -33,8 +33,8 @@ def hero(c):
     """
     def a(i):  # appear class with delay; fade all at loop end
         return ''
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Coffee POS AI: your restaurant, run by AI. Example of the AI manager answering the owner.">',
-         '<title>Coffee POS AI: your restaurant, run by AI</title>',
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Coffee POS AI: your business runs itself. Example of the AI manager answering the owner.">',
+         '<title>Coffee POS AI: your business runs itself</title>',
          f'<style>{css}</style>',
          '<defs>',
          f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c["bg"]}"/><stop offset="1" stop-color="{c["bg2"]}"/></linearGradient>',
@@ -51,15 +51,15 @@ def hero(c):
          f'<text class="f" x="98" y="72" fill="{c["ink"]}" font-weight="800" font-size="22" letter-spacing="-.4">Coffee POS</text>',
          f'<rect x="218" y="52" width="34" height="26" rx="7" fill="#FFCB44"/><text class="f" x="235" y="71" fill="#1A1A18" text-anchor="middle" font-weight="800" font-size="16">AI</text>',
          # eyebrow
-         f'<rect x="48" y="124" width="194" height="28" rx="14" fill="none" stroke="{c["brand"]}" stroke-opacity=".45"/>',
+         f'<rect x="48" y="124" width="222" height="28" rx="14" fill="none" stroke="{c["brand"]}" stroke-opacity=".45"/>',
          f'<g transform="translate(66 138) scale(.62)"><path d="{SPARK}" fill="#FFCB44"/></g>',
-         f'<text class="f" x="80" y="143" fill="{c["brand"]}" font-weight="700" font-size="11.5" letter-spacing="1.6">AI RESTAURANT OS</text>',
+         f'<text class="f" x="80" y="143" fill="{c["brand"]}" font-weight="700" font-size="11.5" letter-spacing="1.6">AI BUSINESS ECOSYSTEM</text>',
          # headline
-         f'<text class="f" x="46" y="206" fill="{c["ink"]}" font-weight="800" font-size="46" letter-spacing="-1.6">Your restaurant,</text>',
-         f'<text class="f" x="46" y="258" fill="{c["ink"]}" font-weight="800" font-size="46" letter-spacing="-1.6">run by <tspan fill="{c["brand"]}">AI</tspan>.</text>',
-         f'<text class="f" x="48" y="302" fill="{c["muted"]}" font-size="15.5">Every sale feeds an AI manager that briefs you,</text>',
-         f'<text class="f" x="48" y="324" fill="{c["muted"]}" font-size="15.5">forecasts the day and tells you what to do next.</text>',
-         f'<text class="f" x="48" y="372" fill="{c["muted"]}" font-size="12.5" letter-spacing=".4">POS · KITCHEN · STOCK · STAFF · CUSTOMERS · ACCOUNTS</text>',
+         f'<text class="f" x="46" y="206" fill="{c["ink"]}" font-weight="800" font-size="46" letter-spacing="-1.6">Your business</text>',
+         f'<text class="f" x="46" y="258" fill="{c["ink"]}" font-weight="800" font-size="46" letter-spacing="-1.6">runs <tspan fill="{c["brand"]}">itself</tspan>.</text>',
+         f'<text class="f" x="48" y="302" fill="{c["muted"]}" font-size="15.5">One AI-run ecosystem does the daily work.</text>',
+         f'<text class="f" x="48" y="324" fill="{c["muted"]}" font-size="15.5">You make the calls. Less effort, every day.</text>',
+         f'<text class="f" x="48" y="372" fill="{c["muted"]}" font-size="12.5" letter-spacing=".4">SALES · KITCHEN · STOCK · STAFF · CUSTOMERS · ACCOUNTS</text>',
     ]
     # right: chat card
     cx, cy, cw, ch = 500, 34, 416, 354
@@ -127,7 +127,7 @@ def flow(c):
           '<circle cx="480" cy="150" r="60" fill="none" stroke="#FFCB44" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 6"/>',
           f'<g transform="translate(480 128)"><path d="{SPARK}" fill="#FFCB44" transform="scale(1.3)"/></g>',
           f'<text class="f" x="480" y="162" fill="#fff" text-anchor="middle" font-size="15" font-weight="800">AI engine</text>',
-          f'<text class="f" x="480" y="179" fill="#fff" fill-opacity=".7" text-anchor="middle" font-size="9.5">learns your restaurant</text>',
+          f'<text class="f" x="480" y="179" fill="#fff" fill-opacity=".7" text-anchor="middle" font-size="9.5">learns your business</text>',
           '</svg>']
     return '\n'.join(s)
 
