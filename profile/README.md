@@ -1,9 +1,7 @@
-<a href="https://coffeeposai.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Coffee POS AI: your business runs itself. The AI Manager answers 'What needs my attention today?' with yesterday's sales, today's rush and a stock reorder." width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="Coffee POS AI: your business runs itself. The AI Manager answers 'What needs my attention today?' with yesterday's sales, today's rush and a stock reorder." width="100%">
+</picture>
 
 ## Not a POS. A business that runs itself.
 
